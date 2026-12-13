@@ -1,0 +1,9 @@
+flowchart LR
+  PM["Package Manager"] -->|"результат TV 38"| H["HomeActivity"]
+  H --- HP["Процесс Home"]
+  HP -->|"3 привязки"| I["IO SDK · Алиса, конфигурация, IO Com"]
+  HP -->|"3 привязки"| S["Services · метрики, уведомления, политики"]
+  HP -->|"ошибка на TV 2293–2294"| N["Запрос get_galleries"]
+  P["Platform · BrickController"] -.->|"возможная политика HOME"| PM
+  P2["Platform · учёт приложений"] -->|"вариант A"| T["TV Provider · Watch Next"]
+  P2 -->|"вариант B"| R["OEM · recents"]

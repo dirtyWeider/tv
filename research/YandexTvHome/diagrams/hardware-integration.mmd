@@ -1,0 +1,12 @@
+flowchart LR
+  CEC["CEC • смена входа"] --> Listener["Platform • TvHdmiService"]
+  TIF["TvInputManager"] -->|список входов| Listener
+  Vendor["DroidLogic HDMI 1–3"] --> TIF
+  Listener -->|порт найден| Play["TV_SOURCE_PLAYBACK"]
+  Play -.-> Unknown["Обработчик не установлен исследованием"]
+  Provider["SourceInfoProvider"] -->|только данные HDMI| Cursor["MatrixCursor"]
+  Media["MediaManagerService"] --> Audio["AudioManager"]
+  Media --> Sessions["MediaSessionManager"]
+  Timer["Settings • таймер"] --> Alarm["AlarmManager"]
+  Alarm --> Receiver["SleepBroadcastReceiver"]
+  Receiver -.-> Power["Попытка события питания"]

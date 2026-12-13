@@ -1,0 +1,25 @@
+sequenceDiagram
+    participant U as Пользователь
+    participant A as Android
+    participant H as Home
+    participant S as Внешние службы
+    participant G as Сетевой клиент
+    Note over U,H: Условная модель. Трассы холодного старта нет
+    U->>A: HOME
+    opt Системный выбор HOME
+        A->>A: Выбор компонента MAIN + HOME
+        Note over A,H: Снимок TV 38 указывает HomeActivity
+        alt Новый процесс при обычном запуске
+            A-->>H: Application и создание Activity
+        else Есть подходящая задача
+            A-->>H: Возможен возврат к существующему экрану
+        end
+    end
+    Note over H,G: Наблюдения в процессе Home. Порядок относительно HOME неизвестен
+    par TV 1832–2187
+        H->>S: Активны шесть привязок
+    and TV 2284–2294
+        H->>G: get_galleries
+        G-->>H: ConnectException
+        H->>H: Запись error_screen_show для main
+    end

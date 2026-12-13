@@ -1,0 +1,21 @@
+Клиент,Цель,Компонент,Источник,Статус связи,Назначение или гипотеза,Данные,Обязательность,Риск недоступности,Альтернатива для нового интерфейса
+com.yandex.tv.home,com.yandex.io.sdk,YandexIoAliceService,TV 1832,ПОДТВЕРЖДЕНО,Ассистент,Содержимое IPC неизвестно,Не установлена,Голосовые команды,Голосовой поиск при наличии обработчика
+com.yandex.tv.home,com.yandex.io.sdk,YandexIoConfigService,TV 1853,ПОДТВЕРЖДЕНО,Конфигурация,Содержимое IPC неизвестно,Не установлена,Внешние настройки,Локальные предпочтения
+com.yandex.tv.home,com.yandex.io.sdk,IoSdkIoComHostService,TV 1865,ПОДТВЕРЖДЕНО,Канал IoCom,Содержимое IPC неизвестно,Не установлена,События IO SDK,Прямого аналога нет
+com.yandex.tv.home,com.yandex.tv.services,MetricaService,TV 2139,ПОДТВЕРЖДЕНО,Аналитика,Содержимое IPC неизвестно,Не установлена,Отчётность,Опустить
+com.yandex.tv.home,com.yandex.tv.services,NotificationService,TV 2169,ПОДТВЕРЖДЕНО,Уведомления,Содержимое IPC неизвестно,Не установлена,Сообщения OEM,NotificationManager для собственных сообщений
+com.yandex.tv.home,com.yandex.tv.services,PolicyManagerService,TV 2187,ПОДТВЕРЖДЕНО,Политики OEM,Содержимое IPC неизвестно,Не установлена,Эффект неизвестен,Публичной замены не установлено
+com.yandex.tv.services.platform,com.yandex.io.sdk,YandexIoConfigService,TV 1835,ПОДТВЕРЖДЕНО,Конфигурация,Содержимое IPC неизвестно,Не установлена,Внешние настройки,Нет прямой замены
+com.yandex.tv.services.platform,com.yandex.io.sdk,YandexIoAliceService,TV 1838,ПОДТВЕРЖДЕНО,Ассистент,Содержимое IPC неизвестно,Не установлена,Голосовые команды,Нет прямой замены
+com.yandex.tv.services.platform,com.yandex.tv.services,MetricaService,TV 2196,ПОДТВЕРЖДЕНО,Аналитика,Содержимое IPC неизвестно,Не установлена,Статистика,Для своего интерфейса опустить
+com.yandex.io.sdk,com.yandex.tv.services.platform,VqeService,TV 2175,ПОДТВЕРЖДЕНО,Обработка голоса,Содержимое IPC неизвестно,Не установлена,Качество голосового ввода,Нет прямой замены
+Связь Home не установлена,com.yandex.tv.settings,SleepBroadcastReceiver,TV 122,НЕДОСТАТОЧНО ДАННЫХ,Таймер,Неизвестны,Не установлена,Таймер сна,Штатное меню
+Связь Home не установлена,com.android.tv.settings,AccessibilitySettingsActivity,"TV 86,2963–2985",НЕДОСТАТОЧНО ДАННЫХ,Настройки Android,Неизвестны,Не установлена,Ошибка закрытия экрана,Settings.ACTION_ACCESSIBILITY_SETTINGS при наличии
+Связь Home не установлена,com.yandex.tv.alice,PerformUserActionsServiceImpl,"TV 54–66,74",НЕДОСТАТОЧНО ДАННЫХ,Голосовые действия,Неизвестны,Не установлена,Служба в crashed,Ручная навигация
+Связь Home не установлена,com.yandex.launcher.updaterapp,UpdateSource (тег),"TV 1010,2346–2348",НЕДОСТАТОЧНО ДАННЫХ,Обновления,Неизвестны,Не установлена,Проверка обновлений,Хранить штатный механизм
+Связь Home не установлена,com.yandex.devices.appstore,Пакет отключён,"TV 79,144",НЕДОСТАТОЧНО ДАННЫХ,Магазин,Неизвестны,Не установлена,Каталог OEM,Запуск уже установленных приложений
+Связь Home не установлена,com.yandex.tv.daydream,Пакет отключён,"TV 76,130",НЕДОСТАТОЧНО ДАННЫХ,Заставка,Неизвестны,Не установлена,Заставка OEM,DreamService при поддержке
+Связь Home не установлена,com.droidlogic.tvinput,Hdmi1–3InputService,TV 1545–1547,НЕДОСТАТОЧНО ДАННЫХ,Входы,Неизвестны,Не установлена,Маршрутизация HDMI,TvInputManager для списка
+Связь Home не установлена,com.droidlogic.android.tv,DroidLogicLiveTv,"TV 151,202",НЕДОСТАТОЧНО ДАННЫХ,ТВ-интерфейс,Неизвестны,Не установлена,Просмотр ТВ,Штатное приложение ТВ
+Связь Home не установлена,com.yandex.tv.live,YandexLiveTv,TV 142,НЕДОСТАТОЧНО ДАННЫХ,ТВ-плеер,Неизвестны,Не установлена,Воспроизведение источников,Штатное меню
+com.yandex.tv.services.platform,com.yandex.tv.home,BrickController.f,P/brick/BrickController.java:217–230,ПОДТВЕРЖДЕНО,Поиск кандидата HOME,MAIN и HOME в пакете Home,Для данной ветки выбора,Нет единственного кандидата,Стандартный выбор HOME при доступности

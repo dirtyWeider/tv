@@ -1,0 +1,15 @@
+Домен,Ресурс,Процесс или профиль,Назначение,Источник,Категория данных,Критичность,Последствия фильтрации,Статус
+rpc.alice.yandex.net,/gproxy/get_galleries,Home,Карусели,TV 993 2293–2329 2491 2618,Запрос каталога,Высокая,Сбой загрузки ленты,ПОДТВЕРЖДЕНО попытка
+rpc.alice.yandex.net,порт 443,IO SDK,Голосовое управление,TV 1004 2415 2474 2754–2813,Настройки приложений,Высокая,Потеря голосовых настроек,ПОДТВЕРЖДЕНО попытка
+quasar.yandex.net,порт 443,updaterapp,Конфигурация и обновления,TV 1010 2268 2346–2348 2735,Проверка обновлений,Высокая,Ошибки UpdateSource,ПОДТВЕРЖДЕНО попытка
+ru.pool.ntp.org,UDP 123,Platform,Время,SystemTimeController.java 110–146,Время,Высокая,Резервная проверка HTTP,ПОДТВЕРЖДЕНО код
+play.googleapis.com,http://play.googleapis.com/play/log/timestamp,Platform,Резервное время,SystemTimeController.java 146–166,Заголовок Date,Высокая,Сбой резерва времени,ПОДТВЕРЖДЕНО код
+scbh.yandex.net,http://scbh.yandex.net/generate_204,Platform,Доступность интернета,PlatformServicesConfigsHolder$a.smali 336–340 2841–2849,Проверка доступности,Высокая,Ложный офлайн,ПОДТВЕРЖДЕНО конфигурация
+www.google.com,http://www.google.com/generate_204,Platform,Доступность интернета,PlatformServicesConfigsHolder$a.smali 336–340 2841–2849,Проверка доступности,Высокая,Ложный офлайн,ПОДТВЕРЖДЕНО конфигурация
+3944830.redirect.appmetrica.yandex.com,HTTPS без параметров,Platform magritte,Атрибуция перехода,magritte_config.json 22–23,Ревизия и переход,Средняя,Сбой ссылки сопряжения,ПОДТВЕРЖДЕНО ссылка
+yandex.ru,https://yandex.ru/iot/external/show-ble-device-list,Platform magritte,Цель ссылки BLE,magritte_config.json 22–23,Тип устройства,Высокая,Сбой сопряжения и других служб зоны,ПОДТВЕРЖДЕНО ссылка
+yandex.net,Зона,Platform,Доверие TLS,network_security_config_common.xml 21–34,Неизвестны,Высокая,Затрагивает RPC и обновления,ПОДТВЕРЖДЕНО область доверия
+yandex.com,Зона,Platform,Доверие TLS,network_security_config_common.xml 21–34,Неизвестны,Высокая,Затрагивает в том числе ссылки атрибуции,ПОДТВЕРЖДЕНО область доверия
+yastatic.net,Зона,Platform,Доверие TLS и возможный CDN,network_security_config_common.xml 21–34,Ресурсы,Не измерена,Возможная потеря статики,ПОДТВЕРЖДЕНО область доверия
+yandex.ru,yandex.ru/support/smart-tv,Settings,Справка,res/values/strings.xml 51,Переход пользователя,Средняя,Потеря ссылки справки,ПОДТВЕРЖДЕНО строка
+support.yandex.ru,Почтовый домен,Settings,Обратная связь,res/values/strings.xml 44,Почта,Не измерена,Может затронуть связь с поддержкой,ПОДТВЕРЖДЕНО строка

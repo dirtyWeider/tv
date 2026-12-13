@@ -1,0 +1,12 @@
+flowchart TD
+  H["Home"] -->|TV 1832| A["IO SDK • Alice"]
+  H -->|TV 1853| C["IO SDK • Config"]
+  H -->|TV 1865| I["IO SDK • IoCom"]
+  H -->|TV 2139| M["Services • Metrica"]
+  H -->|TV 2169| N["Services • Notifications"]
+  H -->|TV 2187| P["Services • PolicyManager"]
+  Platform["Platform"] -->|TV 1835| C
+  Platform -->|TV 1838| A
+  Platform -->|TV 2196| M
+  IO["IO SDK"] -->|TV 2175| V["Platform • VqeService"]
+  Platform -.->|поиск HOME в коде| H
